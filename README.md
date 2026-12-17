@@ -79,7 +79,7 @@ size = 100
 event.whenflagclicked()
 	motion.gotoxy(x "0", y "-150")
 	looks.setsizeto(size "160")
-	looks.seteffectto(EFFECT "COLOR", value "40") // что-то похожее на бирюзовую платформу
+	looks.seteffectto(EFFECT "COLOR", value "40") // что-то похожее на розовую платформу
 	control.forever(
 		substack {
 			control.if(
@@ -119,7 +119,7 @@ event.whenflagclicked()
 		direction {operator.random(from "130", to "230")}
 	)
 	looks.setsizeto(size "50")
-	looks.seteffectto(EFFECT "COLOR", value "15") // что-то похожее на желтый мяч
+	looks.seteffectto(EFFECT "COLOR", value "15") // что-то похожее на мяч
 	control.forever(
 		substack {
 			motion.movesteps(steps var "Speed")
